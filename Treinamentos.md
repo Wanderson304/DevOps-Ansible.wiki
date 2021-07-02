@@ -5,3 +5,7 @@
 2 - [Aprenda Ansible](https://www.udemy.com/course/aprenda-ansible/) <br>
 3 - [Automação com Ansible, treinamento Mão na Massa](https://www.youtube.com/watch?v=7heSXULu2uk) <br>
 4 - [Ansible para SysAdmin](https://www.udemy.com/course/ansible-para-sysadmin/) <br>
+
+**Outros**
+
+[SERVIDOR LINUX #10 - INTRODUÇÃO ao ANSIBLE COMPLETA | TEORIA & PRÁTICA](https://www.youtube.com/watch?v=9FrOA2EaftU) <br>
