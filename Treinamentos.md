@@ -9,3 +9,4 @@
 **Outros**
 
 [SERVIDOR LINUX #10 - INTRODUÇÃO ao ANSIBLE COMPLETA | TEORIA & PRÁTICA](https://www.youtube.com/watch?v=9FrOA2EaftU) <br>
+[Ansible 101 - Infraestrutura como Código com Ansible](https://www.youtube.com/watch?v=GfOj2wgxyF4) <br>
