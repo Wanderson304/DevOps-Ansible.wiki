@@ -1,6 +1,8 @@
 
 **Treinamentos**
 
+[Doc Ansible](https://docs.ansible.com/ansible/latest/installation_guide/intro_configuration.html) <br>
+
 1 - [ANSIBLE – Instalação, inventário, playbooks](http://devopslab.com.br/ansible-instalacao-inventario-playbooks/) <br>
 2 - [Aprenda Ansible](https://www.udemy.com/course/aprenda-ansible/) <br>
 3 - [Automação com Ansible, treinamento Mão na Massa](https://www.youtube.com/watch?v=7heSXULu2uk) <br>
