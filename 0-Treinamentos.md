@@ -2,6 +2,7 @@
 **Treinamentos**
 
 [Doc Ansible](https://docs.ansible.com/ansible/latest/installation_guide/intro_configuration.html) <br>
+[Doc  Ansible-br](http://ansible-br.org/por-que-ansible/) <br>
 [Github Ansible](https://github.com/ansible/ansible) <br/>
 
 1 - [ANSIBLE – Instalação, inventário, playbooks](http://devopslab.com.br/ansible-instalacao-inventario-playbooks/) <br>
