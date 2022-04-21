@@ -17,3 +17,4 @@
 [SERVIDOR LINUX #10 - INTRODUÇÃO ao ANSIBLE COMPLETA | TEORIA & PRÁTICA](https://www.youtube.com/watch?v=9FrOA2EaftU) <br>
 [Ansible 101 - Infraestrutura como Código com Ansible](https://www.youtube.com/watch?v=GfOj2wgxyF4) <br>
 [Live - Automatizando windows com Ansible](https://www.youtube.com/watch?v=NloAcEVqFUI) <br>
+[Live #23 - Criando automações com Ansible](https://www.youtube.com/watch?v=Kjb1Fhb6A4k) <br>
