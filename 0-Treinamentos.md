@@ -13,7 +13,7 @@
 **Outros**
 
 [U**sando o Ansible para Automatizar minha Workstation**](https://www.youtube.com/watch?v=bG2kX7W_s0c) <br>
-[Ansible](https://www.youtube.com/watch?v=ZK9z-QTc-Wg&list=PLt8D2V5latlE71LFQnkPEk4JbFDjh5dMk) <br>
+[Ansible](https://www.youtube.com/watch?v=ZK9z-QTc-Wg&list=PLt8D2V5latlE71LFQnkPEk4JbFDjh5dMk) - OK <br>
 [Ansible on Azure documentation](https://docs.microsoft.com/en-us/azure/developer/ansible/) <br>
 [SERVIDOR LINUX #10 - INTRODUÇÃO ao ANSIBLE COMPLETA | TEORIA & PRÁTICA](https://www.youtube.com/watch?v=9FrOA2EaftU) <br>
 [Ansible 101 - Infraestrutura como Código com Ansible](https://www.youtube.com/watch?v=GfOj2wgxyF4) <br>
