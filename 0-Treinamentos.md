@@ -20,3 +20,4 @@
 [Live - Automatizando windows com Ansible](https://www.youtube.com/watch?v=NloAcEVqFUI) <br>
 [Live #23 - Criando automações com Ansible](https://www.youtube.com/watch?v=Kjb1Fhb6A4k) <br>
 [Introdução a gerenciamento de configuração com Ansible](https://www.youtube.com/watch?v=3nhkD_6Jnpg) <br>
+[Ansible for Absolute Beginners](https://www.youtube.com/playlist?list=PLf2TKe70Vk1PB4Q3saZAekmUmTNsDOitJ)
