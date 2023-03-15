@@ -9,6 +9,7 @@
 2 - [Aprenda Ansible](https://www.udemy.com/course/aprenda-ansible/) <br>
 3 - [Automação com Ansible, treinamento Mão na Massa](https://www.youtube.com/watch?v=7heSXULu2uk) <br>
 4 - [Ansible para SysAdmin](https://www.udemy.com/course/ansible-para-sysadmin/) <br>
+5 - [Terraform with Ansible : Infra Deployment and Automation](https://www.udemy.com/course/terraform-and-ansible/?utm_source=aff-campaign&utm_medium=udemyads&LSNPUBID=I4BERRaCZ8k&ranMID=47901&ranEAID=I4BERRaCZ8k&ranSiteID=I4BERRaCZ8k-iw.vkklLWNIuPSVsBkvmVw) <br>
 
 **Outros**
 
