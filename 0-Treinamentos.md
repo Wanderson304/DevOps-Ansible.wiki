@@ -5,6 +5,8 @@
 [Doc  Ansible-br](http://ansible-br.org/por-que-ansible/) <br>
 [Github Ansible](https://github.com/ansible/ansible) <br/>
 
+Associado a [DevOps-Geral/Ansible](https://github.com/Wanderson304/DevOps-Geral/wiki/1.1-Ansible**) <br>
+
 1 - [ANSIBLE – Instalação, inventário, playbooks](http://devopslab.com.br/ansible-instalacao-inventario-playbooks/) <br>
 2 - [Aprenda Ansible](https://www.udemy.com/course/aprenda-ansible/) <br>
 3 - [Automação com Ansible, treinamento Mão na Massa](https://www.youtube.com/watch?v=7heSXULu2uk) <br>
