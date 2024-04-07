@@ -4,6 +4,7 @@
 [Doc Ansible](https://docs.ansible.com/ansible/latest/installation_guide/intro_configuration.html) <br>
 [Doc  Ansible-br](http://ansible-br.org/por-que-ansible/) <br>
 [Github Ansible](https://github.com/ansible/ansible) <br/>
+[Doc Ansible Azure](https://learn.microsoft.com/pt-br/azure/developer/ansible/) <br>
 
 Associado a [DevOps-Geral/Ansible](https://github.com/Wanderson304/DevOps-Geral/wiki/1.1-Ansible**) <br>
 
