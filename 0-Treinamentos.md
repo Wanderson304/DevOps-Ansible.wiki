@@ -15,6 +15,7 @@ Associado a [DevOps-Geral/Ansible](https://github.com/Wanderson304/DevOps-Geral/
 5 - [Terraform with Ansible : Infra Deployment and Automation](https://www.udemy.com/course/terraform-and-ansible/?utm_source=aff-campaign&utm_medium=udemyads&LSNPUBID=I4BERRaCZ8k&ranMID=47901&ranEAID=I4BERRaCZ8k&ranSiteID=I4BERRaCZ8k-iw.vkklLWNIuPSVsBkvmVw) <br>
 6 - [Seus primeiros passos com Ansible | Ansible ad hoc](https://www.youtube.com/watch?v=LG6O2IL8UIg) <br>
 7 - [Introdução a gerenciamento de configuração com Ansible](https://www.youtube.com/watch?v=3nhkD_6Jnpg&t=48s) <br>
+8 - [Ansible para SysAdmin](https://www.udemy.com/course/ansible-para-sysadmin/?couponCode=F8F4F3F8BAE5C09DE65F) - 2024<br>
 
 **Outros**
 
