@@ -5,3 +5,6 @@
 [Exemplo de Playbook](https://github.com/dunossauro/ansible-lab/blob/main/playbooks/arch_base_packages.yml) <br>
 [Intro to playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks_intro.html) <br>
 [Working with playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) <br>
+
+[Gerenciamento de Configuração 101: Escrevendo Playbooks Ansible](https://www.digitalocean.com/community/tutorials/configuration-management-101-writing-ansible-playbooks-pt) <br>
+[Ansible Playbooks: Guia completo com exemplos](https://spacelift.io/blog/ansible-playbooks) <br>
