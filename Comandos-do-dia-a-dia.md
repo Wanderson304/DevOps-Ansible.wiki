@@ -1,3 +1,10 @@
 **Comandos do dia a dia**
 
 [Dominando o Ansible: um guia passo a passo simplificado](https://medium.com/@thiago.mourao.dev/dominando-o-ansible-um-guia-passo-a-passo-simplificado-83bf5c3341c0) <br>
+
+
+**Outros**
+
+Verificar se o pacote yum estar instalado no grupo de servidores chamado "servidores" <br>
+você pode substituir servidores por o nome de um único servidor e yum pelo nome de outro pacote
+- ansible servidores -m package -a "name=yum state=present"
