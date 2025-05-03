@@ -10,4 +10,4 @@ você pode substituir servidores por o nome de um único servidor e yum pelo nom
 - ansible [servidores] -m package -a "name=[yum] state=present"
 
 Executar um Playbook
-- ansible-playbook [Nome_do_play_book]
+- ansible-playbook [Nome_do_play_book.yml]
