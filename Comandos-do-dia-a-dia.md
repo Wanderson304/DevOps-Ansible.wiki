@@ -5,6 +5,6 @@
 
 **Outros**
 
-Instalar um pacote programa em um grupo de servidores chamado "servidores" <br>
+Verificar se um pacote programa estar instalado em um grupo de servidores chamado "servidores" <br>
 você pode substituir servidores por o nome de um único servidor e yum pelo nome de outro pacote
 - ansible [servidores] -m package -a "name=[yum] state=present"
