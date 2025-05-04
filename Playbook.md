@@ -11,4 +11,5 @@
 
 **Playbooks Prontos**
 
-01 - [desligar todos os Nodes](https://gist.github.com/grisu48/fab40bf6bf518e9c597b66bd7747d081) <br>
+01 - [Desligar todos os Nodes](https://gist.github.com/grisu48/fab40bf6bf518e9c597b66bd7747d081) <br>
+02 - [Instalar Agente zabbix](https://github.com/serviceticst/ansible-zabbix/releases/tag/v1.0) <br>
