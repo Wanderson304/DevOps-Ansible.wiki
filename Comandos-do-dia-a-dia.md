@@ -9,5 +9,14 @@ Verificar se um pacote programa estar instalado em um grupo de servidores chamad
 você pode substituir servidores por o nome de um único servidor e yum pelo nome de outro pacote
 - ansible [servidores] -m package -a "name=[yum] state=present"
 
-Executar um Playbook
+Executar um Playbook <br
 - ansible-playbook [Nome_do_play_book.yml]
+
+- Instalar nginx <br>
+ansible [servidores] -m package -a "name=nginx state=present" -b
+
+- Iniciar serviço  nginx <br>
+ansible [servidores] -m systemd -a "name=nginx state=started" -b
+
+- Parar serviço  nginx <br>
+[ansible] servidores -m systemd -a "name=nginx state=stopped" -b
