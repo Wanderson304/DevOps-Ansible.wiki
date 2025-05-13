@@ -19,4 +19,8 @@ Iniciar serviço  nginx <br>
 - ansible [servidores] -m systemd -a "name=nginx state=started" -b
 
 Parar serviço  nginx <br>
-- ansible servidores -m systemd -a "name=nginx state=stopped" -b
+- ansible [servidores] -m systemd -a "name=nginx state=stopped" -b
+
+Desinstalar nginx <br>
+- ansible [servidores] -m package -a "name=nginx state=absent" -b
+
