@@ -12,11 +12,11 @@ você pode substituir servidores por o nome de um único servidor e yum pelo nom
 Executar um Playbook <br
 - ansible-playbook [Nome_do_play_book.yml]
 
-- Instalar nginx <br>
-ansible [servidores] -m package -a "name=nginx state=present" -b
+Instalar nginx <br
+- ansible [servidores] -m package -a "name=nginx state=present" -b
 
-- Iniciar serviço  nginx <br>
-ansible [servidores] -m systemd -a "name=nginx state=started" -b
+Iniciar serviço  nginx <br>
+- ansible [servidores] -m systemd -a "name=nginx state=started" -b
 
-- Parar serviço  nginx <br>
-[ansible] servidores -m systemd -a "name=nginx state=stopped" -b
+Parar serviço  nginx <br>
+- ansible servidores -m systemd -a "name=nginx state=stopped" -b
