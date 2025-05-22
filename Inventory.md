@@ -14,5 +14,6 @@ Exibir detalhes e configurações de um servidor ou grupo de servidor
 - ansible [server1] -m setup 
 
 Filtrar a configurações de um servidor ou grupo de servidor usando -filter <br>
-Obs: você pode usar expressões regulares tipo começar com **a ou conter *path*
-- ansible [server1] -m setup -a "filter=nome do parametro*"
+[[Obs:]] você pode usar expressões regulares tipo começar com **a ou conter *path* <br>
+[[Obs:]] no exemplo abaixo usamos o * para retornar tudo que conter a palavra **ansible_distribuition** <br>
+- ansible [server1] -m setup -a "filter=ansible_distribuition*"
