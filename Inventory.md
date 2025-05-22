@@ -4,8 +4,11 @@
 
 **Outros**
 
-Listar todos os servidores e ativos <br>
+Listar todos os servidores e ativos
 - ansible all --list
 
-Listar todos os servidores e ativos no formato Json <br>
+Listar todos os servidores e ativos no formato Json
 - ansible-inventory -l
+
+Exibir detalhes e configurações de um servidor ou grupo de servidor 
+- ansible [server1] -m setup 
