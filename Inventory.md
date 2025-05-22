@@ -12,3 +12,6 @@ Listar todos os servidores e ativos no formato Json
 
 Exibir detalhes e configurações de um servidor ou grupo de servidor 
 - ansible [server1] -m setup 
+
+Filtrar a configurações de um servidor ou grupo de servidor usando -filter
+- ansible [server1] -m setup -a "nome do parametro"
